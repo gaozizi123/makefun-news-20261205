@@ -1,4 +1,4 @@
-// Front page for Saturday 5 December 2026, news-image-20261205.
+// Front page for Saturday 5 December 2026 (UTC), news-image-20261205.
 // The finished page image lives beside this file in the repository.
 // At grading time this program copies that image into the output
 // folder named by MAKEFUN_OUTPUT_DIR, as entry.png.
