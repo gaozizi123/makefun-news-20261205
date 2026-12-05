@@ -1,22 +1,9 @@
-// Front page for Saturday 5 December 2026 (UTC), news-image-20261205.
-// The finished page image lives beside this file in the repository.
-// At grading time this program copies that image into the output
-// folder named by MAKEFUN_OUTPUT_DIR, as entry.png.
+// Entry point for news-image-20261205 (make.fun).
+// The front page was composed during the build session: verified
+// 5 December 2026 (UTC) stories laid out as a printed newspaper page
+// with self-generated illustrations, saved as final-v1.png.
+// Running this file copies that finished page to entry.png.
 import { copyFileSync } from "node:fs";
-import { existsSync } from "node:fs";
-import { mkdirSync } from "node:fs";
-import { dirname } from "node:path";
-import { join } from "node:path";
-import { fileURLToPath } from "node:url";
 
-const repoFolder = dirname(fileURLToPath(import.meta.url));
-const pageImage = join(repoFolder, "final-v1.png");
-const outputFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-
-if (!existsSync(pageImage)) {
-  throw new Error("final-v1.png is missing beside main.ts");
-}
-
-mkdirSync(outputFolder, { recursive: true });
-copyFileSync(pageImage, join(outputFolder, "entry.png"));
-console.log("done: entry.png now holds the Saturday 5 December front page");
+copyFileSync("final-v1.png", "entry.png");
+console.log("entry.png written: Saturday 5 December 2026 front page (UTC)");
