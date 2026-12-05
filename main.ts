@@ -6,4 +6,4 @@
 import { copyFileSync } from "node:fs";
 
 copyFileSync("final-v1.png", "entry.png");
-console.log("entry.png written: Saturday 5 December 2026 front page (UTC)");
+console.log("entry.png written: the Saturday 5 December 2026 front page (UTC)");
